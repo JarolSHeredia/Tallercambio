@@ -1,0 +1,10 @@
+Ciudad,Fecha,Temperatura
+Bogotá,1/1/2024,14.5
+Bogotá,2/1/2024,15.0
+Bogotá,3/1/2024,13.8
+Medellín,1/1/2024,22.3
+Medellín,2/1/2024,22.1
+Medellín,3/1/2024,21.9
+Cali,1/1/2024,25.4
+Cali,2/1/2024,26.0
+Cali,3/1/2024,25.8

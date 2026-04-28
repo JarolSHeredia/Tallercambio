@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "UDEA_TP_G1_CambioMonedas-main/lib/jfreechart-1.5.3.jar",
+        "UDEA_TP_G1_CambioMonedas-main/lib/jcalendar-1.4.jar",
+        "Cambio/lib/jfreechart-1.5.3.jar",
+        "Cambio/lib/jcalendar-1.4.jar"
+    ]
+}
